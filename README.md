@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://2311srajan.github.io"><img src="https://img.shields.io/badge/Portfolio-2311srajan.github.io-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0B1120"/></a>
+  <a href="https://2311srajan.github.io"><img src="https://img.shields.io/badge/Portfolio-SRAJAN%20%E2%80%94%20The%20Series-FF4D3D?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0B1120"/></a>
   <a href="https://linkedin.com/in/srajanmishra23"><img src="https://img.shields.io/badge/LinkedIn-srajanmishra23-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1120"/></a>
   <a href="mailto:09srajanmishra@gmail.com"><img src="https://img.shields.io/badge/Email-09srajanmishra@gmail.com-34D399?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1120"/></a>
 </p>
@@ -22,7 +22,7 @@ val srajan = Engineer(
     location    = "Indore, India  (open to relocation, immediate joiner)",
     education   = listOf("B.Tech CSE — BUIT Bhopal (2025)", "M.Tech CSE — in progress"),
     experience  = "SDE Intern @ Kodnest Technologies (6 months, Java · MySQL · testing)",
-    currentlyBuilding = "BolRegister — voice-first register for ASHA health workers",
+    currentlyBuilding = "ERP Incident Copilot — AI triage for SAP support tickets",
     lookingFor  = listOf("SDE", "Backend", "GenAI")
 )
 ```
@@ -64,6 +64,10 @@ Speak one sentence in Hindi/Hinglish/English → structured maternal &amp; newbo
 <a href="https://2311srajan.github.io/bolregister/">Live</a> · <a href="https://github.com/2311Srajan/bolregister">Code</a>
 </td>
 <td width="50%" valign="top">
+<b>🧾 ERP Incident Copilot</b> — <i>new</i><br/>
+Triage copilot for SAP L1/L2 tickets: module, P1–P4 priority, runbook and a draft reply, human-approved. Evaluated on 60 held-out tickets; <b>p95 1.3 ms</b> triage.<br/>
+<sub>Python · FastAPI · TypeScript · Gemini tool calling</sub><br/>
+<a href="https://2311srajan.github.io/ERP-Incident-Copilot/">Live</a> · <a href="https://github.com/2311Srajan/ERP-Incident-Copilot">Code</a><br/><br/>
 <b>📊 More builds</b><br/><br/>
 • <a href="https://github.com/2311Srajan/Credit-Risk-Analytics-Pipeline">Credit Risk Analytics Pipeline</a> — Hive · SAS · R · VBA, AUC 0.842<br/>
 • <a href="https://github.com/2311Srajan/Sentiment-Intent-Classifier-using-PyTorch-Hugging-Face-Transformers-">Sentiment &amp; Intent Classifier</a> — PyTorch · Hugging Face<br/>
@@ -91,6 +95,8 @@ Speak one sentence in Hindi/Hinglish/English → structured maternal &amp; newbo
     <img alt="contribution snake" src="https://raw.githubusercontent.com/2311Srajan/2311Srajan/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
+
+<p align="center"><a href="https://2311srajan.github.io"><b>▶ Watch “SRAJAN — The Series”, my interactive portfolio</b></a></p>
 
 <p align="center"><i>💬 Ask me about LLM apps that work in Indian languages, or how to stop two people booking the same seat.</i></p>
 
