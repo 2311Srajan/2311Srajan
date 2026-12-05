@@ -16,6 +16,8 @@
 
 ### 👋 About me
 
+<img src="assets/portrait.jpg" alt="Srajan Mishra" width="140" align="right" style="border-radius:50%"/>
+
 ```kotlin
 val srajan = Engineer(
     role        = "Software Engineer — Backend, Distributed Systems & GenAI",
@@ -50,8 +52,8 @@ Booking API where a database-enforced seat lock makes double booking impossible 
 <td width="50%" valign="top">
 <a href="https://github.com/2311Srajan/Waitless-AI"><img src="assets/featured-waitless-ai.png" width="100%"/></a>
 <b>🏥 Waitless AI</b><br/>
-Predicts how long a patient will wait at a crowded clinic; ML service validated against historical data.<br/>
-<sub>Python ML · Spring Boot · React · Flutter · Docker — API <b>p95 9.23 ms</b> in load test</sub><br/>
+Predicts wait-time ranges (P10–P90, Monte Carlo) and the best time to visit; Gemini agent answers in Hindi/English with 4 read-only grounded tools.<br/>
+<sub>Python ML · Spring Boot · React · Flutter · Docker — k6: <b>p95 8.58 ms</b> · 0/221 failed</sub><br/>
 <a href="https://2311srajan.github.io/Waitless-AI/">Live</a> · <a href="https://github.com/2311Srajan/Waitless-AI">Code</a>
 </td>
 </tr>
@@ -59,7 +61,7 @@ Predicts how long a patient will wait at a crowded clinic; ML service validated 
 <td width="50%" valign="top">
 <a href="https://2311srajan.github.io/bolregister"><img src="assets/featured-bolregister.png" width="100%"/></a>
 <b>🎙 BolRegister</b><br/>
-Speak one sentence in Hindi/Hinglish/English → structured maternal &amp; newborn record, read back aloud. Rule-based parser + Gemini cross-check, PII stripped before the LLM. <b>19/19 tests</b>. Solo build for Scaler's <i>Build for Bharat</i>.<br/>
+Speak one sentence in Hindi/Hinglish/English → structured maternal &amp; newborn record, read back aloud. Rule-based parser + Gemini cross-check, PII stripped before the LLM. <b>99.0% field accuracy</b> on 24 held-out notes, <b>26 tests</b>. Solo build for Scaler's <i>Build for Bharat</i>.<br/>
 <sub>JavaScript · Gemini / Gemini Nano · Web Speech API · Cloudflare Workers · PWA</sub><br/>
 <a href="https://2311srajan.github.io/bolregister/">Live</a> · <a href="https://github.com/2311Srajan/bolregister">Code</a>
 </td>
