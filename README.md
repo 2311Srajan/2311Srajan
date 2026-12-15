@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=640&lines=Building+backends+that+stay+fast+under+real+traffic;820+req%2Fs+peak+%C2%B7+p95+~45+ms+%C2%B7+zero+double-bookings;Java+%C2%B7+Kotlin+%C2%B7+Spring+Boot+%C2%B7+Python+%C2%B7+GenAI" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=640&lines=Building+backends+that+stay+fast+under+real+traffic;50+threads+%C2%B7+1+seat+%C2%B7+exactly+1+booking;Java+%C2%B7+Kotlin+%C2%B7+Spring+Boot+%C2%B7+Python+%C2%B7+GenAI" alt="Typing intro"/>
 </p>
 
 ---
@@ -46,7 +46,7 @@ val srajan = Engineer(
 <a href="https://github.com/2311Srajan/Distributed-Flight-System"><img src="assets/featured-distributed-flight-system.png" width="100%"/></a>
 <b>✈️ Distributed Flight System</b><br/>
 Booking API where a database-enforced seat lock makes double booking impossible (JUnit: 50 concurrent requests → exactly 1 booking, runs in CI) + <b>Aasmaan</b> web app with live aircraft over India and a Hindi/English AI copilot.<br/>
-<sub>Kotlin · Spring Boot · PostgreSQL · Docker · GitHub Actions — k6: <b>820 req/s</b> peak · <b>p95 ~45 ms</b> · 0.00% errors</sub><br/>
+<sub>Kotlin · Spring Boot · PostgreSQL · Docker · GitHub Actions — <b>50 threads, 1 seat, exactly 1 booking</b></sub><br/>
 <a href="https://2311srajan.github.io/Distributed-Flight-System/">Live</a> · <a href="https://github.com/2311Srajan/Distributed-Flight-System">Code</a>
 </td>
 <td width="50%" valign="top">
