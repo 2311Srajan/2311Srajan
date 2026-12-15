@@ -76,7 +76,8 @@ Triage copilot for SAP L1/L2 tickets: module, P1–P4 priority, runbook and a dr
 • <a href="https://github.com/2311Srajan/AI-Resuyme-Analyzer-with-LLM-">AI Resume Analyzer</a> — Flask · GPT-4 API · AWS EC2<br/>
 • <a href="https://github.com/2311Srajan/SAP-Style-Employee-Payroll-System">Employee &amp; Payroll System</a> — Java · Spring Boot · MySQL<br/>
 • <a href="https://github.com/2311Srajan/Online-Coding-Judge">Online Coding Judge</a> — Flask · MySQL<br/>
-• <a href="https://github.com/2311Srajan/CPU-scheduling-simulator-Operating-System-">CPU Scheduling Simulator</a> — C++
+• <a href="https://github.com/2311Srajan/mini-router">Mini Router</a> — C++17 · multi-threading · OSPF/RIP ideas (<a href="https://2311srajan.github.io/mini-router/">Live</a>)<br/>
+• <a href="https://github.com/2311Srajan/CPU-scheduling-simulator-Operating-System-">CPU Scheduling Simulator</a> — C++17 · FCFS, SJF, Round Robin
 </td>
 </tr>
 </table>
