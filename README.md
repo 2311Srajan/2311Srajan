@@ -29,11 +29,13 @@
   <a href="https://2311srajan.github.io/Waitless-AI/">Waitless AI</a> ·
   <a href="https://2311srajan.github.io/bolregister/">BolRegister</a> ·
   <a href="https://2311srajan.github.io/ERP-Incident-Copilot/">ERP Incident Copilot</a>
+  <br><b>3D portfolio film:</b> <a href="https://2311srajan.github.io/one-seat/">One Seat</a>
 </p>
 
 <details>
 <summary><b>More projects</b></summary>
 
+- [One Seat](https://github.com/2311Srajan/one-seat): scroll-driven 3D portfolio film in three.js ([live](https://2311srajan.github.io/one-seat/))
 - [SCM AI Agent](https://github.com/2311Srajan/scm-ai-agent): multi-agent supply chain assistant, LangGraph and FAISS
 - [Payment Wallet API](https://github.com/2311Srajan/payment-wallet-api): Spring Boot wallet with idempotency and an audit log
 - [HandoverDesk](https://github.com/2311Srajan/handoverdesk): full-stack app in Next.js, Drizzle and Zod
