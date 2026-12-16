@@ -1,0 +1,27 @@
+{
+  "username": "2311Srajan",
+  "name": "Srajan Mishra",
+  "accent": "#d7ff3c",
+  "roles": ["Backend engineer", "distributed systems", "GenAI apps"],
+  "chips": ["Indore, India", "open to work, immediate joiner"],
+  "headlines": [
+    "50 threads, 1 seat, exactly 1 booking.",
+    "Backends that stay correct under real traffic.",
+    "AI apps that work in Hindi, Hinglish and English."
+  ],
+  "about": "B.Tech CSE from BUIT Bhopal (2025), M.Tech CSE in progress. I build backend systems and GenAI apps with Java, Kotlin, Spring Boot and Python. I spent 6 months as a Software Development Intern at Kodnest Technologies, working with Java, MySQL and testing.",
+  "now": "looking for SDE, backend and GenAI roles. Open to relocation.",
+  "links": [
+    {"kind": "website", "label": "Portfolio", "handle": "2311srajan.github.io", "url": "https://2311srajan.github.io"},
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/srajanmishra23", "url": "https://www.linkedin.com/in/srajanmishra23"},
+    {"kind": "email", "label": "Email", "handle": "09srajanmishra@gmail.com", "url": "mailto:09srajanmishra@gmail.com"}
+  ],
+  "work_subtitle": "live demos below",
+  "projects": [
+    {"repo": "Distributed-Flight-System", "description": "Seat booking API with a database lock that makes double booking impossible.", "language": "Kotlin", "language_color": "#A97BFF"},
+    {"repo": "Waitless-AI", "description": "Predicts waiting times and the best time to visit, with a Hindi/English agent.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "bolregister", "description": "Speak one sentence, get a structured maternal and newborn health record.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "ERP-Incident-Copilot", "description": "Triages SAP support tickets and drafts a reply for a human to approve.", "language": "Python", "language_color": "#3572A5"}
+  ],
+  "tools": ["java", "kotlin", "python", "cpp", "js", "ts", "spring", "flask", "react", "flutter", "nodejs", "express", "postgres", "mysql", "mongodb", "docker", "kubernetes", "aws", "azure", "linux", "git", "githubactions", "pytorch", "tensorflow"]
+}
